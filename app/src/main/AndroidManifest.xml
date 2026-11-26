@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission android:name="android.permission.USE_EXACT_ALARM" />
+
+    <application
+        android:name=".ManajerkuApplication"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Manajerku">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Quick Pop-up Dialog for Widget Input without opening main app -->
+        <activity
+            android:name=".widget.QuickTransactionActivity"
+            android:exported="true"
+            android:theme="@style/Theme.Manajerku.Dialog"
+            android:windowSoftInputMode="adjustResize"
+            android:excludeFromRecents="true"
+            android:taskAffinity=""
+            android:launchMode="singleTask" />
+
+        <receiver
+            android:name=".utils.ReminderNotificationReceiver"
+            android:exported="false" />
+
+        <!-- Receiver for interactive widget clicks (checkbox, dropdown/cycling) -->
+        <receiver
+            android:name=".widget.WidgetActionReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.example.manajerku.widget.ACTION_CYCLE_PLAN" />
+                <action android:name="com.example.manajerku.widget.ACTION_CYCLE_SUB_BRANCH" />
+                <action android:name="com.example.manajerku.widget.ACTION_TOGGLE_PLAN_STEP" />
+                <action android:name="com.example.manajerku.widget.ACTION_CYCLE_TASK_FILTER" />
+                <action android:name="com.example.manajerku.widget.ACTION_TOGGLE_TASK" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Finance Summary App Widget (4x1) -->
+        <receiver
+            android:name=".widget.FinanceSummaryWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_finance_summary_info" />
+        </receiver>
+
+        <!-- Task App Widget (4x1 / 4x2) -->
+        <receiver
+            android:name=".widget.TaskWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_task_info" />
+        </receiver>
+
+        <!-- Planning App Widget (4x1 / 4x2) -->
+        <receiver
+            android:name=".widget.PlanningWidgetProvider"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data
+                android:name="android.appwidget.provider"
+                android:resource="@xml/widget_planning_info" />
+        </receiver>
+
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+    </application>
+
+</manifest>

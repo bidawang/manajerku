@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Subtle Drop Shadow Under Emblem -->
+    <path
+        android:pathData="M32,74 C32,74 44,79 54,79 C64,79 76,74 76,74 C76,74 66,82 54,82 C42,82 32,74 32,74 Z"
+        android:fillColor="#35000000" />
+
+    <!-- Left Wing of Monogram 'M' (Cyan-to-Blue Gradient) -->
+    <path
+        android:pathData="M30,70 L30,42 C30,39 33,37 36,38.5 L46,44 C48.5,45.5 50,48 50,51 L50,68 C50,71 46.5,73 44,71.5 L33,65 C31,63.8 30,61.8 30,59.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="30"
+                android:startY="38"
+                android:endX="50"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#38BDF8" android:offset="0.0" />
+                <item android:color="#0284C7" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Right Wing of Monogram 'M' (Indigo-to-Purple Gradient) -->
+    <path
+        android:pathData="M78,70 L78,42 C78,39 75,37 72,38.5 L62,44 C59.5,45.5 58,48 58,51 L58,68 C58,71 61.5,73 64,71.5 L75,65 C77,63.8 78,61.8 78,59.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="58"
+                android:startY="38"
+                android:endX="78"
+                android:endY="72"
+                android:type="linear">
+                <item android:color="#818CF8" android:offset="0.0" />
+                <item android:color="#4F46E5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Center Upward Financial Arrow / Growth Crest (Emerald-to-Mint Gradient) -->
+    <path
+        android:pathData="M54,28 L64,43 L57.5,43 L57.5,62 C57.5,63.5 56,64.5 54,64.5 C52,64.5 50.5,63.5 50.5,62 L50.5,43 L44,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="54"
+                android:startY="28"
+                android:endX="54"
+                android:endY="64"
+                android:type="linear">
+                <item android:color="#34D399" android:offset="0.0" />
+                <item android:color="#059669" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Glowing Top Spark / Gem on Crest -->
+    <path
+        android:pathData="M54,22 L55.5,25.5 L59,27 L55.5,28.5 L54,32 L52.5,28.5 L49,27 L52.5,25.5 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Central Shield Ring Accent -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M43,62 C43,62 48,66 54,66 C60,66 65,62 65,62"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

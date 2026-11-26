@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Widget Colors: Dark Mode -->
+    <color name="widget_summary_bg">#0F172A</color>
+    <color name="widget_summary_stroke">#3338BDF8</color>
+    <color name="widget_title_color">#F8FAFC</color>
+    <color name="widget_subtitle_color">#94A3B8</color>
+    <color name="widget_balance_color">#F8FAFC</color>
+    <color name="widget_stat_box_bg">#1E293B</color>
+    <color name="widget_stat_box_stroke">#334755</color>
+    <color name="widget_divider_color">#334755</color>
+    <color name="widget_income_text">#34D399</color>
+    <color name="widget_expense_text">#F87171</color>
+    <color name="widget_link_color">#38BDF8</color>
+
+    <!-- Quick Income Widget: Dark Mode -->
+    <color name="widget_quick_income_bg">#064E3B</color>
+    <color name="widget_quick_income_stroke">#4D10B981</color>
+    <color name="widget_quick_income_title">#F0FDF4</color>
+    <color name="widget_quick_income_subtitle">#A7F3D0</color>
+    <color name="widget_quick_income_btn_bg">#10B981</color>
+    <color name="widget_quick_income_btn_text">#FFFFFF</color>
+
+    <!-- Quick Expense Widget: Dark Mode -->
+    <color name="widget_quick_expense_bg">#7F1D1D</color>
+    <color name="widget_quick_expense_stroke">#4DEF4444</color>
+    <color name="widget_quick_expense_title">#FFF1F2</color>
+    <color name="widget_quick_expense_subtitle">#FECACA</color>
+    <color name="widget_quick_expense_btn_bg">#EF4444</color>
+    <color name="widget_quick_expense_btn_text">#FFFFFF</color>
+</resources>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Manajerku</string>
+    <!-- Default Web Client ID dari Firebase Authentication Google Sign-In -->
+    <string name="default_web_client_id" translatable="false">685610107678-7trggo73obj6oemek0cotv2h9o6t5dte.apps.googleusercontent.com</string>
+</resources>

@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Circle Container Background -->
+    <path
+        android:pathData="M48,48m-46,0a46,46 0 1,0 92,0a46,46 0 1,0 -92,0"
+        android:fillColor="#1E1B4B" />
+
+    <!-- Border Ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M48,48m-45,0a45,45 0 1,0 90,0a45,45 0 1,0 -90,0"
+        android:strokeWidth="2.5"
+        android:strokeColor="#38BDF8" />
+
+    <!-- Left Wing of Monogram 'M' -->
+    <path
+        android:pathData="M26,62 L26,38 C26,35 29,33.5 31.5,35 L40,39.5 C42.5,41 44,43.5 44,46 L44,61 C44,63.5 41,65 39,63.5 L29,58 C27,57 26,55 26,53 Z"
+        android:fillColor="#0284C7" />
+
+    <!-- Right Wing of Monogram 'M' -->
+    <path
+        android:pathData="M70,62 L70,38 C70,35 67,33.5 64.5,35 L56,39.5 C53.5,41 52,43.5 52,46 L52,61 C52,63.5 55,65 57,63.5 L67,58 C69,57 70,55 70,53 Z"
+        android:fillColor="#6366F1" />
+
+    <!-- Center Upward Financial Arrow / Growth Crest -->
+    <path
+        android:pathData="M48,24 L57,38 L51,38 L51,55 C51,56.5 49.5,57.5 48,57.5 C46.5,57.5 45,56.5 45,55 L45,38 L39,38 Z"
+        android:fillColor="#10B981" />
+
+    <!-- Golden Spark -->
+    <path
+        android:pathData="M48,19 L49.2,22 L52,23.2 L49.2,24.4 L48,27.2 L46.8,24.4 L44,23.2 L46.8,22 Z"
+        android:fillColor="#FBBF24" />
+
+    <!-- Bottom Smile Accent Line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M37,55 C37,55 42,59 48,59 C54,59 59,55 59,55"
+        android:strokeWidth="2.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round" />
+</vector>

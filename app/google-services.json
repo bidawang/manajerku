@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "685610107678",
+    "project_id": "manajerku-48a63",
+    "storage_bucket": "manajerku-48a63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:685610107678:android:c4d4facb8a752d47b83f0f",
+        "android_client_info": {
+          "package_name": "com.example.manajerku"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "685610107678-osssirfm57ko7ag2functr2tvuvgh3o8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.manajerku",
+            "certificate_hash": "1ac878515d5fa96778e321b8aacfd2dc3e92ca49"
+          }
+        },
+        {
+          "client_id": "685610107678-7trggo73obj6oemek0cotv2h9o6t5dte.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApWSL-JHOs3eh0zj6yue7QiFCQaxed8u0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "685610107678-7trggo73obj6oemek0cotv2h9o6t5dte.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
